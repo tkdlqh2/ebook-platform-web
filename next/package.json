@@ -7,7 +7,9 @@
     "build": "node scripts/run-next.mjs build",
     "start": "node scripts/run-next.mjs start",
     "lint": "eslint",
-    "test": "node --test \"tests/*.test.ts\""
+    "test": "node --test \"tests/*.test.ts\"",
+    "test:e2e": "playwright test",
+    "test:integration": "node --test tests/integration/*.test.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
@@ -23,6 +25,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
-    "typescript": "^5"
+    "typescript": "^5",
+    "@playwright/test": "1.64.1"
   }
 }

@@ -1,1 +1,7 @@
 _test/
+
+# Local browser test artifacts
+playwright-report/
+test-results/
+.env.e2e.local
+.test-runtime/
